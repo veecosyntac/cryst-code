@@ -9,3 +9,8 @@
   <a href="https://aistudio.google.com/apps">Start building</a>
 
 </div>
+
+export default defineConfig({
+  base: '/cryst-code/',
+  // ...keep all your existing plugins/settings below this line
+});
